@@ -1,0 +1,13 @@
+Hi {{ hr_name }},
+
+I hope you are doing well.
+
+I am currently looking for suitable opportunities at {{ company_name }}.I am an IIT Kanpur graduate and currently working as a Software Development Engineer at Flipkart.
+
+Please find my resume attached for your review. I would appreciate the opportunity to connect.
+
+Best regards,
+Vandana Basrani
+Phone: +91-8890406081
+LinkedIn: https://www.linkedin.com/in/vandana-basrani-895283203/
+Email: vandanabasraniktl@gmail.com
